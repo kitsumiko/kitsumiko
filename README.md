@@ -11,11 +11,16 @@ finalists get one shot at the last stretch. Even the scoring system has to
 earn my trust by distinguishing a signal I’ve planted in synthetic data
 from pure noise.
 
-A second opinion comes in handy when writing software, too. In
-[<img src="https://raw.githubusercontent.com/yureisha-io/.github/8ff9f64521df4dfc0db0735413d64dfe80ab0722/profile/assets/ghost-flame.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Yureisha](https://github.com/yureisha-io),
-the software factory I’m building for any kind of project or target
-system, one model reviews another’s work. I manage the coding agents from
-a Mac app I’m writing in Swift. With
+Keeping my projects moving became a project of its own. I’m building
+[<img src="https://raw.githubusercontent.com/yureisha-io/.github/8ff9f64521df4dfc0db0735413d64dfe80ab0722/profile/assets/ghost-flame.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Yureisha](https://github.com/yureisha-io)
+as an automated software factory for any kind of project or target system.
+It assigns work from the backlog to coding agents, runs the tests, and
+sends changes back for another pass if a test fails. It also coordinates
+the community around the code, routing contributors’ pull requests for
+review and flagging issues and discussions that need a reply. I run it
+all from a Mac app I’m writing in Swift.
+
+With
 [<img src="https://raw.githubusercontent.com/craneq-io/.github/b03e63e500b7f7aff94508a638f87316db01a1dd/profile/assets/crane-animated.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;CraneQ](https://github.com/craneq-io/engine),
 I translate federal tax rules into Lean, where I have to spell out the
 difference between “this rule doesn’t apply” and “we’re missing a fact.”
