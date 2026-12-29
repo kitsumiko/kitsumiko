@@ -2,14 +2,12 @@ Physics and economics go a long way toward explaining why I build forecasting
 and risk models for financial markets. The part where I started writing my
 own CUDA kernels is a little harder to blame on either department.
 
-My private research and trading platform started in Python and grew into
-a distributed C++ system, now on its seventh version. A hidden Markov model
-helps me spot shifts in market regimes, and I check investment theses
-against a causal graph for contradictions. To see how a model holds up over
-time, I test it on successive stretches of market data it hasn’t seen. The
-finalists get one shot at the last stretch. Even the scoring system has to
-earn my trust by distinguishing a signal I’ve planted in synthetic data
-from pure noise.
+StockKitty started in Python and grew into a distributed C++ research and
+trading platform, now in its seventh iteration. It’s where I work on
+everything from detecting shifts in market regimes and testing investment
+theses against causal graphs to portfolio construction, risk management,
+and execution. Every closed position gives me another opportunity to ask
+whether the models were as good as they thought they were.
 
 I built
 [<img src="https://raw.githubusercontent.com/yureisha-io/.github/8ff9f64521df4dfc0db0735413d64dfe80ab0722/profile/assets/ghost-flame.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Yureisha](https://github.com/yureisha-io),
